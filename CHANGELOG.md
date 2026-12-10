@@ -1,6 +1,7 @@
 ## 3.0.4
 
 - Ported to 26.4
+- Backported to 1.20.1
 - Removed Resourceful Lib dependency
 - Bumped Friends&Foes version to 5.0.7
 
