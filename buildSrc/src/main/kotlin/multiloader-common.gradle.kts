@@ -38,7 +38,6 @@ repositories {
 			includeGroup("maven.modrinth")
 		}
 	}
-	maven("https://maven.resourcefulbees.com/repository/maven-public/") { name = "ResourcefulBees" }
 	maven("https://maven.terraformersmc.com/releases/") { name = "TerraformersMC" }
 	maven("https://maven.isxander.dev/releases")
 	maven("https://maven.isxander.dev/snapshots")
@@ -76,8 +75,6 @@ tasks {
 			"fabricLoaderVersion" to commonMod.depOrNull("fabric_loader"),
 			"fabricApiVersion" to commonMod.depOrNull("fabric_api"),
 			"neoForgeVersion" to commonMod.depOrNull("neoforge"),
-			"resourcefulLibMcVersion" to commonMod.depOrNull("resourceful_lib.mc"),
-			"resourcefulLibLibVersion" to commonMod.depOrNull("resourceful_lib.lib"),
 			"friendsAndFoesVersion" to commonMod.depOrNull("friendsandfoes"),
 		).filterValues { it?.isNotEmpty() == true }.mapValues { (_, v) -> v!! }
 

@@ -31,6 +31,11 @@ dependencies {
 		include("required")
 	}
 	for (mod in friendsAndFoesWithDeps) modImplementation(mod)
+
+	if (stonecutter.eval(commonMod.mc, "<=1.21.11")) {
+		runtimeOnly("org.quiltmc.parsers:json:0.2.1")
+		runtimeOnly("org.quiltmc.parsers:gson:0.2.1")
+	}
 }
 
 loom {
